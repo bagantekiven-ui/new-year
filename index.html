@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Happy New Year 2027, Vency Marie ❤️</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,700;1,500&family=Great+Vibes&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="app.css">
+</head>
+<body class="locked">
+<canvas id="sky" aria-hidden="true"></canvas>
+
+<!-- Opening screen -->
+<div id="welcome">
+  <p class="script">To My Special Someone,</p>
+  <h1>Vency Marie Claridad</h1>
+  <p>Before the year ends, I just want to remind you how special you are to me.</p>
+  <button class="btn glow" id="openBtn">Open Your New Year Surprise ❤️</button>
+</div>
+
+<main id="main" hidden>
+  <nav>
+    <a href="#countdown">Countdown</a><a href="#things">10 Things</a><a href="#letter">Letter</a><a href="#ending">Forever</a>
+    <button id="musicBtn" aria-pressed="false">▶ Play music</button>
+  </nav>
+
+  <section id="countdown" class="hero">
+    <p class="script">Vency, a new year is almost here</p>
+    <h2 id="cdTitle">Counting down to 2027</h2>
+    <div id="timer">
+      <div><b id="d">00</b><span>Days</span></div>
+      <div><b id="h">00</b><span>Hours</span></div>
+      <div><b id="m">00</b><span>Minutes</span></div>
+      <div><b id="s">00</b><span>Seconds</span></div>
+    </div>
+    <div class="actions">
+      <button class="btn glow fire">Launch fireworks 🎆</button>
+      <button class="btn" id="hugBtn">Send You a Virtual Hug 🤗</button>
+    </div>
+    <button id="heartBtn" aria-label="Open a surprise message">❤</button>
+    <p class="hint">Tap the heart for a surprise</p>
+  </section>
+
+  <section id="things">
+    <h2>10 Things I Want You to Know This New Year ❤️</h2>
+    <ol>
+      <li class="reveal">Vency, I am so grateful that you are in my life. Out of all the people I could have met, I got to know you. That still feels like a quiet gift, one I never want to take for granted.</li>
+      <li class="reveal">You have a way of turning a plain day into one I want to remember. A short message from you can change my whole mood, and suddenly the hours feel lighter and brighter.</li>
+      <li class="reveal">Thank you for your kindness, your care, and the way you stay present. You may not notice the small things you do, but I notice them, and my heart keeps every one.</li>
+      <li class="reveal">I treasure what we have shared: the laughter, the conversations, even the comfortable silences. When I miss you, I replay them, and somehow they still make me smile.</li>
+      <li class="reveal">Your dreams matter to me. Chase them, even the ones that scare you. On days when you doubt yourself, borrow my belief in you. I will be cheering the loudest.</li>
+      <li class="reveal">For 2027, I wish you peace that stays, happiness that feels real, and success that makes you proud of yourself. May your heart find rest as often as it finds reasons to celebrate.</li>
+      <li class="reveal">I want to be there on your good days and on your heavy ones. You don't have to be cheerful or strong around me. Come as you are, and I will stay beside you.</li>
+      <li class="reveal">I don't need grand occasions to be happy with you. A simple walk, a shared snack, an ordinary story about your day: those are the moments I find myself holding on to.</li>
+      <li class="reveal">There is so much I still want to do with you. New places, new jokes only we understand, new photos we will laugh at someday. I look forward to every page we haven't written.</li>
+      <li class="reveal">You are special to me, not only when fireworks light the sky but on quiet Tuesdays too. The year will change, the calendar will turn, and my care for you will still be here.</li>
+    </ol>
+  </section>
+
+  <section id="letter">
+    <article class="paper reveal">
+      <h2>A Letter for You, Vency ❤️</h2>
+      <p>My dearest Vency,</p>
+      <p>As this year comes to its last pages, I keep thinking about what I am most thankful for, and my thoughts keep finding their way back to you.</p>
+      <p>Thank you for being someone I can smile about without trying. Thank you for your patience, for your gentle heart, and for the warmth you bring simply by being yourself. I may not always find the right words when we talk, so I wanted to put some of them here, where you can return to them whenever you need.</p>
+      <p>I hope the coming year is gentle with you. When it isn't, I hope you remember how far you have already come. I hope you give yourself the same kindness you so easily give to others. And I hope there is still a place for me in your days, so we can celebrate your wins and get through the hard parts together.</p>
+      <p>Whatever this new year brings, I hope you never forget how precious and appreciated you are. May this year bring you countless reasons to smile, dreams worth chasing, and beautiful moments to remember. Happy New Year, my special someone!</p>
+    </article>
+  </section>
+
+  <section id="ending">
+    <h2 class="script">Cheers to another year of beautiful memories!</h2>
+    <h3>Happy New Year 2027, Vency Marie Claridad! ❤️</h3>
+    <p>May your 2027 be filled with love, laughter, good health, endless blessings, and dreams coming true.</p>
+    <p class="script">With all my love, always. ❤️</p>
+    <button class="btn glow fire">Replay the fireworks</button>
+  </section>
+</main>
+
+<div id="modal" hidden role="dialog" aria-modal="true">
+  <div><p id="modalText"></p><button class="btn" id="closeBtn">Close</button></div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
